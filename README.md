@@ -176,7 +176,7 @@ Source code lives **outside** the harness, in `$SOURCE_ROOT_BASE/<project-slug>/
 
 ```bash
 # 1. Clone
-git clone https://github.com/10Legs/freelance-developer-harness.git
+git clone https://github.com/AI-Captains-Academy/freelance-developer-harness.git
 cd freelance-developer-harness
 
 # 2. Configure
